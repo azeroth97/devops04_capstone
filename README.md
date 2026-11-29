@@ -8,7 +8,7 @@
   Công nghệ sử dụng:
     - Backend: SpringBoot + Postgres
     - Frontend: Reactjs
-    - Scaper: Jsoup (Java)
+    - Scraper: Jsoup (Java)
 ```
 
 ## Installation
